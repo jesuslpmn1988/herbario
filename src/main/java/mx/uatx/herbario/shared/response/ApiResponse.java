@@ -1,0 +1,4 @@
+package mx.uatx.herbario.shared.response;
+
+public class ApiResponse {
+}
